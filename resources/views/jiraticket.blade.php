@@ -42,6 +42,7 @@
                             <select class="form-control dropdown-choices" data-trigger id="application" placeholder="This is a search placeholder">
                                 <option value="Chrome-Extension">Chrome Extension</option>
                                 <option value="Web-App">Web App</option>
+                                <option value="Others-New-App-Tool">Others - New App/Tool </option>
                             </select>
                         </div>
                         <div class="mb-3">
